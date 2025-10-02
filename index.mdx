@@ -1,97 +1,143 @@
 ---
-title: "Introduction"
-description: "Welcome to the new home for your documentation"
+title: "Welcome to FileFetch"
+description: "Export Salesforce files with speed, security, and simplicity"
 ---
 
-## Setting up
+## What is FileFetch?
 
-Get your documentation site up and running in minutes.
+FileFetch is a modern desktop application for exporting files from Salesforce. Whether you need to download legacy Attachments or Salesforce Files (ContentVersion), FileFetch makes bulk file exports fast, secure, and effortless.
 
 <Card
-  title="Start here"
+  title="Get started in 5 minutes"
   icon="rocket"
   href="/quickstart"
   horizontal
 >
-  Follow our three step quickstart guide.
+  Download, install, and run your first export in minutes.
 </Card>
 
-## Make it yours
-
-Design a docs site that looks great and empowers your users.
+## Key Features
 
 <Columns cols={2}>
   <Card
-    title="Edit locally"
-    icon="pen-to-square"
-    href="/development"
+    title="Visual Query Builder"
+    icon="filter"
+    href="/query-builder"
   >
-    Edit your docs locally and preview them in real time.
+    Find files using intuitive filters - no SOQL knowledge required.
   </Card>
   <Card
-    title="Customize your site"
-    icon="palette"
-    href="/essentials/settings"
-  >
-    Customize the design and colors of your site to match your brand.
-  </Card>
-    <Card
-    title="Set up navigation"
-    icon="map"
-    href="/essentials/navigation"
-  >
-    Organize your docs to help users find what they need and succeed with your product.
-  </Card>
-  <Card
-    title="API documentation"
-    icon="terminal"
-    href="/api-reference/introduction"
-  >
-    Auto-generate API documentation from OpenAPI specifications.
-  </Card>
-</Columns>
-
-## Create beautiful pages
-
-Everything you need to create world-class documentation.
-
-<Columns cols={2}>
-  <Card
-    title="Write with MDX"
-    icon="pen-fancy"
-    href="/essentials/markdown"
-  >
-    Use MDX to style your docs pages.
-  </Card>
-  <Card
-    title="Code samples"
+    title="Power Mode (SOQL)"
     icon="code"
-    href="/essentials/code"
+    href="/power-mode"
   >
-    Add sample code to demonstrate how to use your product.
+    Advanced users can write custom SOQL queries with full control.
   </Card>
   <Card
-    title="Images"
-    icon="image"
-    href="/essentials/images"
+    title="CSV Import"
+    icon="file-csv"
+    href="/csv-import"
   >
-    Display images and other media.
+    Bulk select files by uploading a CSV with file IDs.
   </Card>
   <Card
-    title="Reusable snippets"
-    icon="recycle"
-    href="/essentials/reusable-snippets"
+    title="Fast Downloads"
+    icon="bolt"
+    href="/performance"
   >
-    Write once and reuse across your docs.
+    10x faster with concurrent downloads - export 1000 files in ~5 minutes.
   </Card>
 </Columns>
 
-## Need inspiration?
+## Why FileFetch?
 
-<Card
-  title="See complete examples"
-  icon="stars"
-  href="https://mintlify.com/customers"
->
-  Browse our showcase of exceptional documentation sites.
-</Card>
+<CardGroup cols={3}>
+  <Card title="🚀 Fast" icon="gauge-high">
+    Download thousands of files in minutes with 1-10 concurrent downloads
+  </Card>
+  <Card title="🔒 Secure" icon="shield-check">
+    Your data never touches our servers - direct connection to Salesforce only
+  </Card>
+  <Card title="✨ Simple" icon="sparkles">
+    No training needed - intuitive interface gets you exporting immediately
+  </Card>
+</CardGroup>
+
+## Export Options
+
+FileFetch supports both modern Salesforce Files and legacy Attachments:
+
+<Tabs>
+  <Tab title="Salesforce Files">
+    **ContentVersion & ContentDocument**
+
+    Export modern Salesforce Files attached to any object (Accounts, Cases, Opportunities, etc.)
+
+    - Latest or all versions
+    - Rich metadata
+    - Superior organization
+  </Tab>
+  <Tab title="Legacy Attachments">
+    **Attachment Object**
+
+    Export legacy attachments that haven't been migrated to Files
+
+    - Classic attachment support
+    - Parent record relationships
+    - Backward compatibility
+  </Tab>
+</Tabs>
+
+## Ready to Get Started?
+
+<CardGroup cols={2}>
+  <Card
+    title="Download FileFetch"
+    icon="download"
+    href="https://filefetch.app/download"
+  >
+    Get the free trial for Mac or Windows
+  </Card>
+  <Card
+    title="Quick Start Guide"
+    icon="book-open"
+    href="/quickstart"
+  >
+    Run your first export in 5 minutes
+  </Card>
+  <Card
+    title="Installation"
+    icon="rocket"
+    href="/installation"
+  >
+    Platform-specific setup instructions
+  </Card>
+  <Card
+    title="Troubleshooting"
+    icon="life-buoy"
+    href="/troubleshooting"
+  >
+    Common issues and solutions
+  </Card>
+</CardGroup>
+
+## Security & Privacy
+
+<Note>
+FileFetch processes everything **locally on your computer**. Your credentials are stored securely in your system's keychain, and file downloads go directly from Salesforce to your machine. We never see your data.
+</Note>
+
+<CardGroup cols={2}>
+  <Card title="OAuth 2.0 Support" icon="key">
+    Secure authentication using industry-standard OAuth
+  </Card>
+  <Card title="OS Keychain Storage" icon="lock">
+    Credentials protected by macOS Keychain or Windows Credential Manager
+  </Card>
+  <Card title="No FileFetch Servers" icon="server">
+    Direct Salesforce connection - no middleman
+  </Card>
+  <Card title="Audit Logs" icon="file-lines">
+    Detailed export history and summary reports
+  </Card>
+</CardGroup>

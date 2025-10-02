@@ -1,68 +1,93 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "FileFetch Documentation",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#0176D3",
+    "light": "#00A1E0",
+    "dark": "#0B5CAB"
   },
   "favicon": "/favicon.svg",
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Getting Started",
+        "icon": "rocket",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Introduction",
             "pages": [
               "index",
-              "quickstart",
-              "development"
+              "quickstart"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Setup",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
-            ]
-          },
-          {
-            "group": "Writing content",
-            "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
-            ]
-          },
-          {
-            "group": "AI tools",
-            "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "installation",
+              "authentication"
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
+        "tab": "Core Features",
+        "icon": "sparkles",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "Querying Files",
             "pages": [
-              "api-reference/introduction"
+              "query-builder",
+              "power-mode",
+              "csv-import"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "Exporting Files",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "export-config",
+              "export-destinations"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Advanced",
+        "icon": "code",
+        "groups": [
+          {
+            "group": "Topics",
+            "pages": [
+              "performance",
+              "export-history",
+              "settings"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Support",
+        "icon": "life-buoy",
+        "groups": [
+          {
+            "group": "Help",
+            "pages": [
+              "troubleshooting",
+              "faq"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "reference/salesforce-objects",
+              "reference/soql-examples",
+              "reference/error-codes"
+            ]
+          },
+          {
+            "group": "Updates",
+            "pages": [
+              "changelog"
             ]
           }
         ]
@@ -71,14 +96,14 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
+          "anchor": "Download",
+          "href": "https://filefetch.app/download",
+          "icon": "download"
         },
         {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
+          "anchor": "GitHub",
+          "href": "https://github.com/filefetch",
+          "icon": "github"
         }
       ]
     }
@@ -90,33 +115,25 @@
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "label": "Contact Support",
+        "href": "mailto:support@filefetch.app"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
+      "label": "Download FileFetch",
+      "href": "https://filefetch.app/download"
     }
   },
   "contextual": {
     "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
+      "copy",
+      "view"
+    ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "github": "https://github.com/filefetch"
     }
   }
 }
